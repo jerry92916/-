@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生物圖鑑 | 金門潮間帶生態導覽</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0077b6">
+
+</head>
+<body>
+  <header>
+    <h1>金門潮間帶生態導覽</h1>
+    <nav>
+      <a href="index.html">首頁</a>
+      <a href="intro.html">潮間帶介紹</a>
+      <a href="bio.html" class="active">生物圖鑑</a>
+      <a href="conservation.html">環境保育</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>🪸 金門潮間帶常見生物</h2>
+      <p>
+        金門潮間帶孕育豐富的生物多樣性，以下為幾種常見代表生物：
+      </p>
+    </section>
+
+    <div class="bio-section">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Hermit_crab.jpg" alt="寄居蟹">
+        <h3>寄居蟹</h3>
+        <p>利用貝殼作為保護殼，是潮間帶沙灘上常見的小型甲殼類。</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Chiton.jpg" alt="石鱉">
+        <h3>石鱉</h3>
+        <p>附著在岩石表面，能緊貼岩面以防止被浪潮沖走。</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Limpet.jpg" alt="帽貝">
+        <h3>帽貝</h3>
+        <p>外形似帽子，附著於潮間帶岩石上，以藻類為食。</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Seaweed_on_rock.jpg" alt="海藻">
+        <h3>海藻</h3>
+        <p>提供棲息地與食物來源，是潮間帶最重要的初級生產者。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 金門潮間帶生態導覽 | 製作指導：宏傑
+  </footer>
+</body>
+</html>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js');
+  }
+</script>
+

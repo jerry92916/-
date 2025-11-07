@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>金門潮間帶生態導覽</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>金門潮間帶生態導覽</h1>
+    <nav>
+      <a href="index.html" class="active">首頁</a>
+      <a href="intro.html">潮間帶介紹</a>
+      <a href="bio.html">生物圖鑑</a>
+      <a href="conservation.html">環境保育</a>
+      <a href="about.html">關於我們</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>🌊 認識金門潮間帶</h2>
+      <p>
+        金門位於台灣海峽西側，擁有豐富多樣的潮間帶生態系。這裡的潮間帶不僅孕育各式海洋生物，
+        也是自然教育與生態保育的重要場域。不同區域如后湖、建功嶼、珠山與翟山等潮間帶，
+        各自擁有獨特的地形與生態環境。
+      </p>
+    </section>
+
+    <section class="map-section">
+      <h2>🗺 金門地圖</h2>
+      <iframe id="mapFrame" src="https://www.google.com/maps?q=金門&output=embed"></iframe>
+    </section>
+
+    <div class="dropdown">
+      <label for="spot">選擇潮間帶地點：</label>
+      <select id="spot" onchange="showSpotInfo()">
+        <option value="">--請選擇--</option>
+        <option value="建功嶼">建功嶼</option>
+        <option value="后湖">后湖</option>
+        <option value="珠山">珠山</option>
+        <option value="翟山">翟山</option>
+      </select>
+    </div>
+
+    <div id="spot-info" class="intro" style="display:none;"></div>
+
+    <section>
+      <h2>🦀 常見潮間帶生物</h2>
+      <div class="bio-section">
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Fiddler_crab.jpg" alt="招潮蟹">
+          <h3>招潮蟹</h3>
+          <p>以揮舞大螯聞名，是潮間帶的代表性生物之一，常出現在泥灘地。</p>
+        </div>
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Sea_anemone_2009.jpg" alt="海葵">
+          <h3>海葵</h3>
+          <p>附著於岩石表面，以觸手捕食浮游生物，是潮間帶常見的刺胞動物。</p>
+        </div>
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Sea_star_%28Asteroidea%29.jpg" alt="海星">
+          <h3>海星</h3>
+          <p>多數生活在潮間帶岩礁區，以貝類為食，具有強大再生能力。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 金門潮間帶生態導覽 | 製作指導：宏傑
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
